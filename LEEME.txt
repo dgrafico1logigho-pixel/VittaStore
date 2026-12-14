@@ -1,0 +1,29 @@
+VITTA STORE — SITIO WEB PRELIMINAR
+
+Archivos:
+- index.html: página principal.
+- terminos-y-condiciones.html: términos de uso del sitio informativo actual.
+- politica-de-privacidad.html: política de tratamiento de datos para los canales de contacto actuales.
+- styles.css y assets/: estilos e identidad visual.
+
+Los datos de identificación y contacto se transcribieron de la página disponible del certificado:
+- Razón social: VITTA STORE
+- NIT: 900697563-0
+- Matrícula: 661996-15
+- Dirección: CL 41 NORTE # 10 - 736 CS 68, Cali - Valle
+- Correo: Contacto@vittastore.website
+- Teléfono: 3000734713
+
+IMPORTANTE:
+Los textos legales son borradores informativos, no una revisión jurídica personalizada.
+Los términos cubren únicamente el sitio informativo actual: no se ha confirmado catálogo,
+actividad económica, precios, pagos, entregas, garantías, retracto, devoluciones ni proceso
+de compra. Antes de habilitar ventas en línea, completa y revisa esas condiciones conforme
+a la operación real y la legislación colombiana.
+La política de privacidad describe el sitio actual sin formularios, cuentas, checkout ni
+analítica propia. Debe actualizarse si se agregan esas funciones, campañas, cookies o
+integraciones de terceros.
+
+El PDF disponible solo contiene una página digital rotulada "Página: 1 de 7"; por ello,
+esta web sigue siendo preliminar y no debe presentarse como una web legal/comercial final
+sin completar la revisión documental y operativa.
